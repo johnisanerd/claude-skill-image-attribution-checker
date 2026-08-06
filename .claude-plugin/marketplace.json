@@ -1,0 +1,29 @@
+{
+  "name": "claude-skill-image-attribution-checker",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Image Attribution Checker. Find Where Your Images Are Used, powered by the Apify Google Lens API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-image-attribution-checker",
+      "source": "./apify-image-attribution-checker",
+      "skills": "./",
+      "description": "Run exact-match sweeps per image and get every page using it: page URL, source site, title, and the shown date, ready to diff against a licensed-domain allowlist for attribution checks, stolen-photo detection, and takedown lists. Batch a portfolio and schedule monthly sweeps. Pay",
+      "keywords": [
+        "image",
+        "attribution",
+        "apify",
+        "json",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
